@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "magicbucket.aternos.me",
+    "ip": "cavador.aternos.host",
     "port": 28964,
     "version": "1.21.2",
     "try-creative": false
